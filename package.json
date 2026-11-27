@@ -1,0 +1,29 @@
+{
+    "name": "worldos",
+    "version": "1.0.0",
+    "description": "",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "data": "node scripts/build-data.mjs",
+        "data:extra": "node scripts/build-extra-data.mjs",
+        "test": "node --test tests/*.test.mjs",
+        "test:e2e": "node tests/e2e.mjs"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "dependencies": {
+        "@fontsource/ibm-plex-mono": "^5.3.0",
+        "@fontsource/ibm-plex-sans": "^5.3.0",
+        "globe.gl": "^2.46.2",
+        "three": "^0.186.1"
+    },
+    "devDependencies": {
+        "flag-icons": "^7.5.0",
+        "playwright-core": "^1.64.1",
+        "vite": "^8.3.4"
+    }
+}
